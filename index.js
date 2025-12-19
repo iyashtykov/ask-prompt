@@ -1,7 +1,7 @@
 (async function(codioIDE, window) {
 
   const systemPrompt = "You are a help assistant"
-  codioIDE.coachBot.register("askPromptButton", "Ask a question", onButtonPress)
+  codioIDE.coachBot.register("askPromptButton", "Ask a great question", onButtonPress)
   async function onButtonPress() {
     const context = await codioIDE.coachBot.getContext()
     const input = await codioIDE.coachBot.input("Please paste the message you want me to explain!")
