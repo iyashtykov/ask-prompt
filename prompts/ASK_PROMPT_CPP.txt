@@ -1,0 +1,24 @@
+The page of the assignment that the student is reading:
+<assignment>
+{{"type": "VARIABLE", "name": "GUIDE_CONTENT"}}
+</assignment>
+
+The solution of the teacher:
+<solution>
+{{"type": "INSTRUCTOR_VIEW", "filepath": ".guides/secure/solution_file.cpp"}}
+</solution>
+
+The code that the student was given at the start:
+<starter_code>
+{{"type": "STARTER_CODE", "filepath": "student_file.cpp"}}
+</starter_code>
+
+The code of the student now:
+<student_code>
+{{"type": "VARIABLE", "name": "STUDENT_FILE_CONTENT"}}
+</student_code>
+
+The question of the student:
+<question>
+{{"type": "VARIABLE", "name": "INPUT"}}
+</question>

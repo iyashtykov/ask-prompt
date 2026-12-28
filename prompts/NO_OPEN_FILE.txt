@@ -1,0 +1,9 @@
+The page of the assignment that the student is reading:
+<assignment>
+{{"type": "VARIABLE", "name": "GUIDE_CONTENT"}}
+</assignment>
+
+The student has no open code file. The question of the student:
+<question>
+{{"type": "VARIABLE", "name": "INPUT"}}
+</question>
